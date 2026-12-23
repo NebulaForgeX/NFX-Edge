@@ -1,4 +1,4 @@
-import { ClockIcon, LayoutDashboardIcon, ShieldCheck, UserPlusIcon } from "nfx-ui/icons";
+import { ClockIcon, LayoutDashboardIcon, ShieldCheck, UserPlusIcon } from "pulsoicon-react";
 import { memo, useMemo } from "react";
 import { Badge, Button, Flex, Grid, Heading, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

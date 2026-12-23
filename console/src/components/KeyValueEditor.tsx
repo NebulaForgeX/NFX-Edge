@@ -1,4 +1,4 @@
-import { TrashIcon, UserPlusIcon } from "nfx-ui/icons";
+import { TrashIcon, UserPlusIcon } from "pulsoicon-react";
 import { Button, Flex, IconButton, Text, TextField } from "@radix-ui/themes";
 export type KeyValuePair = { key: string; value: string };
 

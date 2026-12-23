@@ -1,4 +1,4 @@
-import { AnimatedIcon, HomeIcon, LogoutIcon, RightChevron, UserIcon } from "nfx-ui/icons";
+import { HomeIcon, LogOutIcon, RightChevron, UserIcon } from "pulsoicon-react";
 
 import { useEffect, useRef, useState } from "react";
 import { Avatar, Box, Button, Container, Flex, IconButton, Section, Text } from "@radix-ui/themes";
@@ -7,7 +7,7 @@ import { useCurrentProfile } from "nfx-ui/hooks";
 import { closeAsider, useAuthStore, useLayoutStore } from "nfx-ui/stores";
 import { useTranslation } from "react-i18next";
 
-import { Logo, PreferencesPopover } from "@/components";
+import { AppIcon, Logo, PreferencesPopover } from "@/components";
 import { routerEventEmitter } from "@/events/router";
 import { ROUTES } from "@/navigations";
 import { buildImageUrl, logoutSession, resolveAccountDisplayName, resolveAccountInitial, safeNullable } from "@/utils";
@@ -122,7 +122,7 @@ function Asider() {
                         <Logo title={APP_NAME} subtitle="Live local map" />
                       )}
                       <IconButton ref={closeButtonRef} variant="outline" size="2" aria-label={t("header.closeMenu")} onClick={closeAsider}>
-                        <AnimatedIcon icon={RightChevron} size={14} />
+                        <AppIcon icon={RightChevron} size={14} />
                       </IconButton>
                     </Flex>
                   </Section>
@@ -132,7 +132,7 @@ function Asider() {
                       <Flex asChild direction="column" gap="3">
                         <nav>
                           <Button type="button" variant="ghost" color="gray" size="3" className={styles.navLink} onClick={() => navigateFromMenu(ROUTES.HOME)}>
-                            <AnimatedIcon icon={HomeIcon} size={18} aria-hidden="true" />
+                            <AppIcon icon={HomeIcon} size={18} aria-hidden="true" />
                             <Text as="span" size="2">
                               {t("header.home")}
                             </Text>
@@ -155,7 +155,7 @@ function Asider() {
                               routerEventEmitter.navigate({ to: ROUTES.PROFILE });
                             }}
                           >
-                            <AnimatedIcon icon={UserIcon} size={18} aria-hidden="true" />
+                            <AppIcon icon={UserIcon} size={18} aria-hidden="true" />
                             {t("header.profile")}
                           </Button>
                           <Button
@@ -168,7 +168,7 @@ function Asider() {
                               void logoutSession().then(() => routerEventEmitter.navigate({ to: ROUTES.LOGIN }));
                             }}
                           >
-                            <AnimatedIcon icon={LogoutIcon} size={18} aria-hidden="true" />
+                            <AppIcon icon={LogOutIcon} size={18} aria-hidden="true" />
                             {t("header.logout")}
                           </Button>
                         </>

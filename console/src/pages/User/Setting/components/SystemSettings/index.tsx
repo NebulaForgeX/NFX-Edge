@@ -1,4 +1,4 @@
-import { FilledBellIcon, SaveIcon } from "nfx-ui/icons";
+import { BellFilledIcon, SaveIcon } from "pulsoicon-react";
 import { useEffect, useState } from "react";
 import { Button, Card, Flex, Section, Switch, Text } from "@radix-ui/themes";
 import { useCurrentProfile, useUpdateProfileSettings } from "nfx-ui/hooks";
@@ -31,7 +31,7 @@ export default function SystemSettings() {
         <Text as="label" size="2" weight="medium">
           <Flex align="center" justify="between" gap="3">
             <Flex align="center" gap="2">
-              <FilledBellIcon size={14} />
+              <BellFilledIcon size={14} />
               {t("loginEmailNotification")}
             </Flex>
             <Switch checked={loginNotification} onCheckedChange={setLoginNotification} />

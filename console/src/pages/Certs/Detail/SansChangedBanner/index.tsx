@@ -1,5 +1,5 @@
 import { Callout } from "@radix-ui/themes";
-import { TriangleAlertIcon } from "nfx-ui/icons";
+import { TriangleAlertIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { useTranslation } from "react-i18next";
 

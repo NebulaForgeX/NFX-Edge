@@ -1,4 +1,4 @@
-import { FileDescriptionIcon, HomeIcon, MagnifierIcon, RouterIcon, ShieldCheck, StackIcon, XIcon, type AnimatedIconComponent } from "nfx-ui/icons";
+import { FileDescriptionIcon, HomeIcon, MagnifierIcon, RouterIcon, ShieldCheck, StackIcon, XIcon, type PulsoIcon } from "pulsoicon-react";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Box, Container, Dialog, Flex, IconButton, Inset, ScrollArea, Section, Separator, Text, VisuallyHidden } from "@radix-ui/themes";
 import { LayoutGroup, motion } from "motion/react";
@@ -16,7 +16,7 @@ interface SearchItem {
   id: string;
   title: string;
   description: string;
-  icon: AnimatedIconComponent;
+  icon: PulsoIcon;
   onSelect: () => void;
 }
 

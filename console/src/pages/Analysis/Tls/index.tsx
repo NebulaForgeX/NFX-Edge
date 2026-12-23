@@ -1,4 +1,4 @@
-import { CheckedIcon, MagnifierIcon, ShieldCheck, TriangleAlertIcon } from "nfx-ui/icons";
+import { CheckedIcon, MagnifierIcon, ShieldCheck, TriangleAlertIcon } from "pulsoicon-react";
 import { memo, useMemo, useRef, useState } from "react";
 import { Badge, Box, Button, Callout, Card, DataList, Flex, Grid, Heading, Section, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

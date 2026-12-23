@@ -1,4 +1,5 @@
-import { AnimatedIcon, ArrowNarrowRightIcon } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import { ArrowNarrowRightIcon } from "pulsoicon-react";
 import { Box, Button, Flex, Grid, Heading, Link, Section, Text } from "@radix-ui/themes";
 import { AuthSignupPlatformEnum, LanguageEnum } from "nfx-ui/enums";
 import { useSendVerificationCode, useSignupWithEmail } from "nfx-ui/hooks";
@@ -95,7 +96,7 @@ export default function SignupPage() {
               <SignupRememberController />
               <Button type="submit" size="3" loading={signup.isPending} className={styles.submit}>
                 {t("submit")}
-                <AnimatedIcon icon={ArrowNarrowRightIcon} size={16} />
+                <AppIcon icon={ArrowNarrowRightIcon} size={16} />
               </Button>
             </form>
           </Flex>

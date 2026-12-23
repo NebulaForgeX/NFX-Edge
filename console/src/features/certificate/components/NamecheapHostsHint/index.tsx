@@ -1,6 +1,6 @@
 import { memo, useEffect, useState } from "react";
 import { Button, Flex, ScrollArea, Section, Text } from "@radix-ui/themes";
-import { RouterIcon } from "nfx-ui/icons";
+import { RouterIcon } from "pulsoicon-react";
 import { useFormContext } from "react-hook-form";
 import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router";

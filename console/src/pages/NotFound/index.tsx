@@ -1,4 +1,4 @@
-import { InfoCircleIcon } from "nfx-ui/icons";
+import { InfoCircleIcon } from "pulsoicon-react";
 import { Button, Flex } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";
 

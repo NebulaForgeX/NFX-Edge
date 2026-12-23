@@ -1,5 +1,4 @@
-import { PlusIcon } from "@radix-ui/react-icons";
-import { ArrowNarrowLeftIcon, PenIcon, ShieldCheck, TrashIcon, TriangleAlertIcon, WorldIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, PenIcon, PlusIcon, ShieldCheck, TrashIcon, TriangleAlertIcon, WorldIcon } from "pulsoicon-react";
 import { memo, useMemo, useState } from "react";
 import { Badge, Button, Card, Code, DataList, Flex, Grid, Heading, IconButton, Text, TextArea, Tooltip } from "@radix-ui/themes";
 import { PageFrame } from "@/layouts";
@@ -189,7 +188,7 @@ const NamecheapDomainDetailPage = memo(() => {
           <Input key="mxPref" size="1" value={draft.mxPref} placeholder={t("mxPref")} onChange={(e) => setDraft((p) => ({ ...p, mxPref: e.target.value }))} onKeyDown={onAddKeyDown} />,
           <Tooltip key="add" content={t("add")}>
             <IconButton size="1" onClick={saveAdd} disabled={!canAdd} loading={addHost.isPending} aria-label={t("add")}>
-              <PlusIcon />
+              <PlusIcon size={15} />
             </IconButton>
           </Tooltip>,
         ]}

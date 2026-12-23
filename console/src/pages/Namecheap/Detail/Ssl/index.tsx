@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, ShieldCheck, TriangleAlertIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, ShieldCheck, TriangleAlertIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Badge, Button, Grid, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

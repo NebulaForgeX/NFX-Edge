@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Avatar, Box, Button, Container, DropdownMenu, Flex, IconButton, Section, Text } from "@radix-ui/themes";
-import { HamburgerMenuIcon } from "@radix-ui/react-icons";
+import { MenuIcon } from "pulsoicon-react";
 import { APP_NAME } from "nfx-ui/config";
 import { useCurrentProfile } from "nfx-ui/hooks";
 import { openAsider, setHeaderHeight, useAuthStore, useLayoutStore } from "nfx-ui/stores";
@@ -74,7 +74,7 @@ function Header() {
                           aria-controls="mobile-asider"
                           onClick={openAsider}
                         >
-                          <HamburgerMenuIcon width={20} height={20} />
+                          <MenuIcon size={20} />
                         </IconButton>
                         <PreferencesPopover />
 

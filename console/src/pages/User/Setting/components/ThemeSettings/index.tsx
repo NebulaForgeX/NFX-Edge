@@ -1,4 +1,4 @@
-import { CheckedIcon, RefreshIcon, SaveIcon } from "nfx-ui/icons";
+import { CheckedIcon, RefreshIcon, SaveIcon } from "pulsoicon-react";
 import type { ReactNode } from "react";
 
 import { useEffect, useState } from "react";

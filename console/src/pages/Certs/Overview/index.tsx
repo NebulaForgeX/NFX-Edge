@@ -1,4 +1,4 @@
-import { ClockIcon, EyeIcon, LockIcon, MagnifierIcon, PenIcon, RefreshIcon, ShieldCheck, TrashIcon, TriangleAlertIcon, UserPlusIcon } from "nfx-ui/icons";
+import { ClockIcon, EyeIcon, LockIcon, MagnifierIcon, PenIcon, RefreshIcon, ShieldCheck, TrashIcon, TriangleAlertIcon, UserPlusIcon } from "pulsoicon-react";
 import { Suspense as ReactSuspense, memo, useCallback, useState } from "react";
 import { Badge, Button, Flex, Grid, IconButton, Text, TextField, Tooltip } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

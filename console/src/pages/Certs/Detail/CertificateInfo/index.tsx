@@ -1,5 +1,6 @@
 import { Callout, Card, Code, DataList, Flex, Heading, Text } from "@radix-ui/themes";
-import { AnimatedIcon, InfoCircleIcon, TriangleAlertIcon } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import { InfoCircleIcon, TriangleAlertIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -32,7 +33,7 @@ const CertificateInfo = memo(({ certDetail }: CertificateInfoProps) => {
       <Flex direction="column" gap="4">
         <Flex align="center" gap="2">
           <Flex align="center" justify="center" className={styles.stamp}>
-            <AnimatedIcon icon={InfoCircleIcon} size={14} />
+            <AppIcon icon={InfoCircleIcon} size={14} />
           </Flex>
           <Heading as="h2" size="3" weight="bold">
             {t("certificate.info")}

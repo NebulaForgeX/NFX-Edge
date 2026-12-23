@@ -1,6 +1,6 @@
 import type { AccentColorEnum, GrayColorEnum } from "nfx-ui/enums";
 
-import { CheckIcon, GearIcon } from "@radix-ui/react-icons";
+import { CheckIcon, GearIcon } from "pulsoicon-react";
 import { Box, Button, Flex, IconButton, Popover, RadioCards, SegmentedControl, Separator, Text, Theme } from "@radix-ui/themes";
 import { AccentColor, Appearance, GrayColor, Language, LANGUAGE_VALUES, PanelBackground, Radius, Scaling } from "nfx-ui/enums";
 import { useBaseLabel, useLanguageLabel, useSyncPreference } from "nfx-ui/hooks";
@@ -38,7 +38,7 @@ function PreferencesPopover({ triggerVariant = "outline" }: PreferencesPopoverPr
     <Popover.Root>
       <Popover.Trigger>
         <IconButton variant={triggerVariant} size="2" aria-label={t("header.preferences")}>
-          <GearIcon />
+          <GearIcon size={15} />
         </IconButton>
       </Popover.Trigger>
       <Popover.Content width="400px" side="bottom" align="end" sideOffset={8}>
@@ -67,7 +67,7 @@ function PreferencesPopover({ triggerVariant = "outline" }: PreferencesPopoverPr
                     style={{ background: swatchVar(c) }}
                     onClick={() => syncPreference({ theme: { accent: AccentColor(c) } })}
                   >
-                    {active ? <CheckIcon color="var(--accent-contrast)" width={11} height={11} /> : null}
+                    {active ? <CheckIcon color="var(--accent-contrast)" size={11} /> : null}
                   </Button>
                 );
               })}
@@ -94,7 +94,7 @@ function PreferencesPopover({ triggerVariant = "outline" }: PreferencesPopoverPr
                     style={{ background: swatchVar(c) }}
                     onClick={() => syncPreference({ theme: { gray: GrayColor(c) } })}
                   >
-                    {active ? <CheckIcon color="var(--accent-contrast)" width={11} height={11} /> : null}
+                    {active ? <CheckIcon color="var(--accent-contrast)" size={11} /> : null}
                   </Button>
                 );
               })}

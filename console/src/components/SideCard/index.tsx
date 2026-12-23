@@ -1,14 +1,14 @@
-import type { AnimatedIconComponent } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import type { PulsoIcon } from "pulsoicon-react";
 import type { ReactNode } from "react";
 
 import { memo } from "react";
 import { Card, Flex, Text } from "@radix-ui/themes";
-import { AnimatedIcon } from "nfx-ui/icons";
 
 import styles from "./s.module.css";
 
 export interface SideCardProps {
-  icon?: AnimatedIconComponent;
+  icon?: PulsoIcon;
   title?: ReactNode;
   caption?: ReactNode;
   children?: ReactNode;
@@ -21,7 +21,7 @@ const SideCard = memo(({ icon, title, caption, children }: SideCardProps) => (
         <Flex align="center" gap="3" minWidth="0">
           {icon ? (
             <Flex align="center" justify="center" flexShrink="0" className={styles.stamp}>
-              <AnimatedIcon icon={icon} size={18} />
+              <AppIcon icon={icon} size={18} />
             </Flex>
           ) : null}
           <Flex direction="column" gap="1" minWidth="0">

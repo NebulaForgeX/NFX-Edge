@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, RouterIcon, UserPlusIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, RouterIcon, UserPlusIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Button, Grid, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

@@ -1,4 +1,4 @@
-import { DownloadIcon, StackIcon } from "nfx-ui/icons";
+import { DownloadIcon, StackIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Flex, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

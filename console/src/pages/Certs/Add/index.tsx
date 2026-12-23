@@ -1,10 +1,10 @@
-import { AnimatedIcon, ArrowNarrowLeftIcon, FileDescriptionIcon, RocketIcon, UploadIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, FileDescriptionIcon, RocketIcon, UploadIcon } from "pulsoicon-react";
 import { memo, useState } from "react";
 import { Badge, Button, Card, Flex, Grid, Heading, SegmentedControl, Separator, Text } from "@radix-ui/themes";
 import { FormProvider } from "react-hook-form";
 import { useTranslation } from "react-i18next";
 
-import { ActionBar, PageHeader, Suspense } from "@/components";
+import { ActionBar, AppIcon, PageHeader, Suspense } from "@/components";
 import { routerEventEmitter } from "@/events/router";
 import {
   CertificateApplyForm,
@@ -73,7 +73,7 @@ const CertAddPage = memo(() => {
                     {index > 0 ? <Separator size="4" /> : null}
                     <Flex gap="3" align="start">
                       <Flex align="center" justify="center" flexShrink="0" className={styles.stamp} data-active={active ? "true" : "false"}>
-                        <AnimatedIcon icon={MODE_ICON[item]} size={18} />
+                        <AppIcon icon={MODE_ICON[item]} size={18} />
                       </Flex>
                       <Flex direction="column" gap="1" minWidth="0">
                         <Flex align="center" gap="2" wrap="wrap">

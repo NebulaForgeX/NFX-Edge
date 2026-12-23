@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, CurrencyDollarIcon, PenIcon, RefreshIcon, RouterIcon, ShieldCheck, StackIcon, TrashIcon, TriangleAlertIcon, WalletIcon, WorldIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, CurrencyDollarIcon, PenIcon, RefreshIcon, RouterIcon, ShieldCheck, StackIcon, TrashIcon, TriangleAlertIcon, WalletIcon, WorldIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Badge, Button, Callout, Card, Code, DataList, Flex, Grid, Heading, Separator, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

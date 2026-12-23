@@ -1,5 +1,4 @@
-import { PlusIcon } from "@radix-ui/react-icons";
-import { ArrowNarrowLeftIcon, CheckedIcon, MagnifierIcon, StackIcon, TriangleAlertIcon, WorldIcon, XIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, CheckedIcon, MagnifierIcon, PlusIcon, StackIcon, TriangleAlertIcon, WorldIcon, XIcon } from "pulsoicon-react";
 import type { ReactNode } from "react";
 import { memo, useMemo, useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
@@ -525,7 +524,7 @@ const NamecheapDomainsBulkPage = memo(() => {
               {t("bulk.available")}
             </Text>
             <Button type="button" size="1" variant="soft" disabled={available.length === 0} onClick={addAvailable}>
-              <PlusIcon />
+              <PlusIcon size={15} />
               {t("bulk.selectAll")}
             </Button>
           </Flex>
@@ -543,7 +542,7 @@ const NamecheapDomainsBulkPage = memo(() => {
                       <Container size="4" px="3">
                         <Flex align="center" justify="between" gap="3">
                           <Text size="2">{row.name}</Text>
-                          <PlusIcon className={styles.pickIcon} />
+                          <PlusIcon size={15} className={styles.pickIcon} />
                         </Flex>
                       </Container>
                     </Section>
@@ -729,7 +728,7 @@ const NamecheapDomainsBulkPage = memo(() => {
                         ))}
                         <Flex>
                           <Button type="button" size="1" variant="outline" color="gray" onClick={appendReplace}>
-                            <PlusIcon />
+                            <PlusIcon size={15} />
                             {t("bulk.replaceRow")}
                           </Button>
                         </Flex>
@@ -765,7 +764,7 @@ const NamecheapDomainsBulkPage = memo(() => {
                         ))}
                         <Flex>
                           <Button type="button" size="1" variant="outline" color="gray" onClick={appendCopyRule}>
-                            <PlusIcon />
+                            <PlusIcon size={15} />
                             {t("bulk.copyRow")}
                           </Button>
                         </Flex>
@@ -828,7 +827,7 @@ const NamecheapDomainsBulkPage = memo(() => {
                         ))}
                         <Flex>
                           <Button type="button" size="1" variant="outline" color="gray" onClick={appendAdd}>
-                            <PlusIcon />
+                            <PlusIcon size={15} />
                             {t("bulk.addRow")}
                           </Button>
                         </Flex>

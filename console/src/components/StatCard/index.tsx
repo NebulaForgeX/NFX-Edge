@@ -1,9 +1,9 @@
-import type { AnimatedIconComponent } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import type { PulsoIcon } from "pulsoicon-react";
 import type { ReactNode } from "react";
 
 import { memo } from "react";
 import { Card, Flex, Text } from "@radix-ui/themes";
-import { AnimatedIcon } from "nfx-ui/icons";
 
 import { AnimatedNumber } from "@/animations";
 
@@ -12,7 +12,7 @@ import styles from "./s.module.css";
 export type StatCardTone = "accent" | "amber" | "red" | "green" | "gray";
 
 export interface StatCardProps {
-  icon: AnimatedIconComponent;
+  icon: PulsoIcon;
   label: string;
   value: number | string;
   tone?: StatCardTone;
@@ -38,7 +38,7 @@ const StatCard = memo(({ icon, label, value, tone = "accent", suffix }: StatCard
         </Flex>
       </Flex>
       <Flex align="center" justify="center" flexShrink="0" className={styles.icon} data-tone={tone}>
-        <AnimatedIcon icon={icon} size={20} />
+        <AppIcon icon={icon} size={20} />
       </Flex>
     </Flex>
   </Card>

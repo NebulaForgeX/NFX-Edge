@@ -1,4 +1,4 @@
-import { DownloadIcon, FileDescriptionIcon, XIcon } from "nfx-ui/icons";
+import { DownloadIcon, FileDescriptionIcon, XIcon } from "pulsoicon-react";
 import { memo, useEffect, useState } from "react";
 import { Button, Callout, Container, Dialog, Flex, IconButton, Inset, ScrollArea, Section, Separator, Skeleton, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

@@ -1,11 +1,12 @@
-import { AnimatedIcon, type AnimatedIconComponent, CheckedIcon, CopyIcon } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import { CheckedIcon, CopyIcon, type PulsoIcon } from "pulsoicon-react";
 import { memo, useEffect, useState } from "react";
 import { Button, Card, Container, Flex, ScrollArea, Section, Text } from "@radix-ui/themes";
 
 import styles from "./s.module.css";
 
 interface PemBlockProps {
-  icon: AnimatedIconComponent;
+  icon: PulsoIcon;
   label: string;
   copyLabel: string;
   value: string;
@@ -30,7 +31,7 @@ const PemBlock = memo(({ icon, label, copyLabel, value, muted = false, onCopy }:
         <Flex align="center" justify="between" gap="3">
           <Flex align="center" gap="2" minWidth="0">
             <Flex align="center" justify="center" flexShrink="0" className={styles.stamp}>
-              <AnimatedIcon icon={icon} size={14} />
+              <AppIcon icon={icon} size={14} />
             </Flex>
             <Text size="1" weight="bold" truncate className={styles.kind}>
               {label}

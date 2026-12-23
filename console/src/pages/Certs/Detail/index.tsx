@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, ClockIcon, LockIcon, ShieldCheck } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, ClockIcon, LockIcon, ShieldCheck } from "pulsoicon-react";
 import { memo } from "react";
 import { Badge, Button, Card, Flex, Grid, Separator, Text } from "@radix-ui/themes";
 import { useParams } from "react-router";

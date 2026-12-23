@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, PenIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, PenIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Badge, Button, Grid, Text } from "@radix-ui/themes";
 import { PageFrame } from "@/layouts";

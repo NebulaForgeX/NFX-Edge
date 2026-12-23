@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, PenIcon, UploadIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, PenIcon, UploadIcon } from "pulsoicon-react";
 import type { ReactNode } from "react";
 
 import { useRef, useState } from "react";

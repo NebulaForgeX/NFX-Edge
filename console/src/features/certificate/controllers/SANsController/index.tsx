@@ -1,5 +1,4 @@
-import { PlusIcon } from "@radix-ui/react-icons";
-import { XIcon } from "nfx-ui/icons";
+import { PlusIcon, XIcon } from "pulsoicon-react";
 import type { CertificateFormSharedValues } from "../../schemas/certificateSchema";
 
 import { memo, useEffect, useRef, useState } from "react";
@@ -122,7 +121,7 @@ const SANsController = memo(({ disabled = false, readOnly = false }: SANsControl
               </Box>
               {!locked ? (
                 <Button type="button" variant="outline" color="gray" onClick={() => commitPrefix(field)}>
-                  <PlusIcon />
+                  <PlusIcon size={15} />
                   {t("form.sansAdd")}
                 </Button>
               ) : null}

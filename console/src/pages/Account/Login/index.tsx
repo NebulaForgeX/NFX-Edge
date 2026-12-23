@@ -1,4 +1,5 @@
-import { AnimatedIcon, ArrowNarrowRightIcon, RightChevron } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import { ArrowNarrowRightIcon, RightChevron } from "pulsoicon-react";
 import type { Login } from "nfx-ui/types";
 
 import { useMemo, useState } from "react";
@@ -88,7 +89,7 @@ export default function LoginPage() {
       </Flex>
       <Button type="submit" size="3" className={styles.submit} loading={pending}>
         {t("form.submit")}
-        <AnimatedIcon icon={ArrowNarrowRightIcon} size={16} />
+        <AppIcon icon={ArrowNarrowRightIcon} size={16} />
       </Button>
     </>
   );
@@ -160,7 +161,7 @@ export default function LoginPage() {
                           void chooseProfile(profile);
                         }}
                       >
-                        {selectProfile.isPending ? <Spinner size="1" /> : <AnimatedIcon icon={RightChevron} size={14} />}
+                        {selectProfile.isPending ? <Spinner size="1" /> : <AppIcon icon={RightChevron} size={14} />}
                       </IconButton>
                     </Table.Cell>
                   </Table.Row>

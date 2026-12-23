@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, DownloadIcon, FileDescriptionIcon, StackIcon, TrashIcon, TriangleAlertIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, DownloadIcon, FileDescriptionIcon, StackIcon, TrashIcon, TriangleAlertIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Badge, Button, Flex, Grid, IconButton, Link, Text, Tooltip } from "@radix-ui/themes";
 import { PageFrame } from "@/layouts";

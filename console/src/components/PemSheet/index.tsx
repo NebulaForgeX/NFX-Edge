@@ -1,4 +1,4 @@
-import { UploadIcon } from "nfx-ui/icons";
+import { UploadIcon } from "pulsoicon-react";
 import type { ChangeEvent, DragEvent } from "react";
 
 import { useRef, useState } from "react";

@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, UsersIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, UsersIcon } from "pulsoicon-react";
 import type { Profile } from "nfx-ui/types";
 
 import { useState } from "react";

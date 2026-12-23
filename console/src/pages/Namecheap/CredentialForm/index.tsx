@@ -1,7 +1,7 @@
 import { memo, useEffect, useState } from "react";
 import { Box, Button, Callout, Card, Flex, Grid, Section, Switch, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";
-import { InfoCircleIcon, WifiIcon } from "nfx-ui/icons";
+import { InfoCircleIcon, WifiIcon } from "pulsoicon-react";
 
 import { Input } from "@/components";
 import { useDnsOutboundIp } from "@/hooks/dns";

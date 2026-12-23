@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Button } from "@/components";
 

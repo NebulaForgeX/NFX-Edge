@@ -1,4 +1,4 @@
-import { StackIcon, type AnimatedIconComponent } from "nfx-ui/icons";
+import { StackIcon, type PulsoIcon } from "pulsoicon-react";
 import type { ReactNode } from "react";
 
 import { useRef } from "react";
@@ -22,7 +22,7 @@ export interface DataTableProps<T> {
   rowKey: (row: T) => string;
   empty?: string;
   loading?: boolean;
-  emptyIcon?: AnimatedIconComponent;
+  emptyIcon?: PulsoIcon;
   emptyAction?: ReactNode;
   onRowClick?: (row: T) => void;
   selected?: (row: T) => boolean;

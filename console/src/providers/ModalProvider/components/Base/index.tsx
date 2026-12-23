@@ -1,4 +1,4 @@
-import { CheckedIcon, InfoCircleIcon, XIcon, type AnimatedIconComponent } from "nfx-ui/icons";
+import { CheckedIcon, InfoCircleIcon, XIcon, type PulsoIcon } from "pulsoicon-react";
 import { Button, Dialog, Flex, ScrollArea, VisuallyHidden } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";
 
@@ -6,7 +6,7 @@ import { hideModal, useModalStore } from "@/stores/modal";
 
 import styles from "./s.module.css";
 
-const TYPE_CONFIG: Record<string, { icon: AnimatedIconComponent; tone: "green" | "red" | "accent" }> = {
+const TYPE_CONFIG: Record<string, { icon: PulsoIcon; tone: "green" | "red" | "accent" }> = {
   success: { icon: CheckedIcon, tone: "green" },
   error: { icon: XIcon, tone: "red" },
   info: { icon: InfoCircleIcon, tone: "accent" },

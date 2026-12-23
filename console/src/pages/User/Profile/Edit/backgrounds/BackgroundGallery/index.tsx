@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, ArrowNarrowRightIcon, CameraIcon, SaveIcon, TrashIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, ArrowNarrowRightIcon, CameraIcon, SaveIcon, TrashIcon } from "pulsoicon-react";
 import type { Profile } from "nfx-ui/types";
 
 import { useRef } from "react";

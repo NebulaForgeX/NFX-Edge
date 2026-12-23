@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { AnimatedIcon, EyeIcon, EyeOffIcon } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import { EyeIcon, EyeOffIcon } from "pulsoicon-react";
 
 import { useState } from "react";
 import { Flex, IconButton, Text, TextField } from "@radix-ui/themes";
@@ -47,7 +48,7 @@ const LoginPasswordController = ({ labelAside }: LoginPasswordControllerProps) =
                 aria-label={visible ? t("form.hidePassword") : t("form.showPassword")}
                 onClick={() => setVisible((v) => !v)}
               >
-                <AnimatedIcon icon={visible ? EyeOffIcon : EyeIcon} size={14} />
+                <AppIcon icon={visible ? EyeOffIcon : EyeIcon} size={14} />
               </IconButton>
             </TextField.Slot>
           </TextField.Root>

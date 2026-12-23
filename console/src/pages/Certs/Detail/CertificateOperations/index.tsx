@@ -1,4 +1,4 @@
-import { PenIcon, RefreshIcon, TrashIcon } from "nfx-ui/icons";
+import { PenIcon, RefreshIcon, TrashIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Flex, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

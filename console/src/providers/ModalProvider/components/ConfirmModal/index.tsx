@@ -1,4 +1,4 @@
-import { TriangleAlertIcon } from "nfx-ui/icons";
+import { TriangleAlertIcon } from "pulsoicon-react";
 import { memo, useEffect, useState } from "react";
 import { Button, Card, Dialog, Flex, Grid, Switch, Text, VisuallyHidden } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

@@ -1,4 +1,4 @@
-import { ArrowNarrowLeftIcon, LockIcon, StackIcon, TriangleAlertIcon, WorldIcon } from "nfx-ui/icons";
+import { ArrowNarrowLeftIcon, LockIcon, StackIcon, TriangleAlertIcon, WorldIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Button, Grid, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

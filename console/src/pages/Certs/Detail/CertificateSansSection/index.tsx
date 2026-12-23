@@ -1,5 +1,6 @@
 import { Badge, Card, Flex, Heading, Text } from "@radix-ui/themes";
-import { AnimatedIcon, LayersIcon } from "nfx-ui/icons";
+import { AppIcon } from "@/components";
+import { LayersIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { useTranslation } from "react-i18next";
 import { safeArray } from "nfx-ui/utils";
@@ -24,7 +25,7 @@ const CertificateSansSection = memo(({ sans }: CertificateSansSectionProps) => {
         <Flex align="start" justify="between" gap="4">
           <Flex align="start" gap="3" minWidth="0">
             <Flex align="center" justify="center" flexShrink="0" className={styles.stamp} aria-hidden>
-              <AnimatedIcon icon={LayersIcon} size={14} />
+              <AppIcon icon={LayersIcon} size={14} />
             </Flex>
             <Flex direction="column" gap="1" minWidth="0">
               <Heading as="h2" id="cert-sans-heading" size="3" weight="bold">

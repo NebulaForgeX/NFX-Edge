@@ -1,4 +1,4 @@
-import { RouterIcon, ShieldCheck, StackIcon, UserPlusIcon } from "nfx-ui/icons";
+import { RouterIcon, ShieldCheck, StackIcon, UserPlusIcon } from "pulsoicon-react";
 import { memo } from "react";
 import { Badge, Button, Grid, Text } from "@radix-ui/themes";
 import { useTranslation } from "react-i18next";

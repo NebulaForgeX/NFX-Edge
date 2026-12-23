@@ -5,7 +5,7 @@ import { memo, useCallback } from "react";
 import { Button, Flex, Grid } from "@radix-ui/themes";
 import { useFormContext } from "react-hook-form";
 import { useTranslation } from "react-i18next";
-import { SparklesIcon } from "nfx-ui/icons";
+import { SparklesIcon } from "pulsoicon-react";
 import { safeArray, safeStringable } from "nfx-ui/utils";
 
 import { useParseCertificatePreview } from "@/hooks";

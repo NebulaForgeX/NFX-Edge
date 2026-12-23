@@ -1,4 +1,4 @@
-import { GearIcon } from "nfx-ui/icons";
+import { GearIcon } from "pulsoicon-react";
 import type { ReactNode } from "react";
 
 import { Button, Flex, Grid, Heading, Section, Text } from "@radix-ui/themes";
