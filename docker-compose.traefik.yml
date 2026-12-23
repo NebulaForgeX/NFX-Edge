@@ -5,7 +5,7 @@ name: nfx-edge-traefik
 
 services:
   traefik:
-    image: traefik:v3.7.13
+    image: traefik:v3.8.3
     container_name: NFX-Edge-Reverse-Proxy
     restart: unless-stopped
     security_opt:
